@@ -4,7 +4,7 @@
 
 # Shimazu
 
-Just a bored person tinkering with Minecraft plugins to fill the time.
+Just a bored person tinkering with plugins to fill the time.
 Most repos here are ports and patches — dig around if you're looking for something.
 
 ![Java](https://img.shields.io/badge/Java-25-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
