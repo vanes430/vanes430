@@ -23,6 +23,6 @@ Just a bored person vibe coding to fill the time.
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=vanes430&theme=transparent&hide_border=true)
 
-Kontak: Discord `exec_shimazu`
+![Discord](https://img.shields.io/badge/Discord-exec_shimazu-5865F2?style=flat-square&logo=discord&logoColor=white)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=100&section=footer" width="100%"/>
