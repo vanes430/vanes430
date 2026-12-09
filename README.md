@@ -7,8 +7,6 @@
 Just a bored person tinkering with Minecraft plugins to fill the time.
 Most repos here are ports and patches — dig around if you're looking for something.
 
-### Badge timbunan
-
 ![Java](https://img.shields.io/badge/Java-25-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
