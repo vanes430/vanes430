@@ -4,8 +4,8 @@
 
 # Shimazu
 
-Suka utak-atik plugin Minecraft, terutama bawa plugin lama supaya bisa jalan di server sendiri.
-Repo di profil ini kebanyakan hasil porting dan patch — silakan gali sendiri kalau ada yang dicari.
+Just a bored person tinkering with Minecraft plugins to fill the time.
+Most repos here are ports and patches — dig around if you're looking for something.
 
 ### Badge timbunan
 
