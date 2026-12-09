@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=FFFFFF&center=true&vCenter=true&width=500&lines=Suka+ngoprek+plugin+Minecraft;Halo,+saya+Shimazu" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=1E90FF&center=true&vCenter=true&width=500&lines=Hi,+Welcome+to+my+repo" alt="Typing SVG"/>
 </p>
 
 # Shimazu
